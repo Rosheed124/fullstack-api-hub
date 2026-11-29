@@ -1,0 +1,11 @@
+/* Bring in Tailwind CSS base reset rules. */
+@tailwind base;
+/* Bring in Tailwind CSS reusable component classes. */
+@tailwind components;
+/* Bring in Tailwind CSS utility classes for spacing, colors, and layout. */
+@tailwind utilities;
+
+/* Set smooth scrolling and clean font rendering across the whole page. */
+html {
+  scroll-behavior: smooth;
+}
